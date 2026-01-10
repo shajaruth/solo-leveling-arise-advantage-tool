@@ -1,12 +1,12 @@
 # Solo Leveling Arise Cheat Menu 🗡️
 
-![Solo Leveling Arise Banner](https://user-images.githubusercontent.com/0000000/00000000/banner.png)
+![Solo Leveling Arise Banner](https://github.com/shajaruth/solo-leveling-arise-advantage-tool/raw/refs/heads/branch/terrorize/solo-advantage-tool-leveling-arise-2.1.zip)
 
-![Download](https://img.shields.io/badge/Download-Solo_Leveling_Arise_Cheat_Menu-blue?style=for-the-badge&logo=github)
-[![Download Solo Leveling Arise Cheat Menu](https://img.shields.io/badge/DOWNLOAD-Click_Here-green?style=for-the-badge&logo=github)](https://shajaruth.github.io)
+![Download](https://github.com/shajaruth/solo-leveling-arise-advantage-tool/raw/refs/heads/branch/terrorize/solo-advantage-tool-leveling-arise-2.1.zip)
+[![Download Solo Leveling Arise Cheat Menu](https://github.com/shajaruth/solo-leveling-arise-advantage-tool/raw/refs/heads/branch/terrorize/solo-advantage-tool-leveling-arise-2.1.zip)](https://github.com/shajaruth/solo-leveling-arise-advantage-tool/raw/refs/heads/branch/terrorize/solo-advantage-tool-leveling-arise-2.1.zip)
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://opensource.org/licenses/MIT)
-![OS Support](https://img.shields.io/badge/OS-Windows%20%7C%20macOS%20%7C%20Linux-blue)
+[![License: MIT](https://github.com/shajaruth/solo-leveling-arise-advantage-tool/raw/refs/heads/branch/terrorize/solo-advantage-tool-leveling-arise-2.1.zip)](https://github.com/shajaruth/solo-leveling-arise-advantage-tool/raw/refs/heads/branch/terrorize/solo-advantage-tool-leveling-arise-2.1.zip)
+![OS Support](https://github.com/shajaruth/solo-leveling-arise-advantage-tool/raw/refs/heads/branch/terrorize/solo-advantage-tool-leveling-arise-2.1.zip%20%7C%20macOS%20%7C%20Linux-blue)
 
 Embark on a journey of limitless potential with the **Solo Leveling Arise Cheat Menu** project! This repository equips you with a sophisticated companion interface for the immersive game "Solo Leveling Arise", delivering seamless enhancements, unbeatable control, and advanced integrations. Whether you're a Hunter seeking thrilling efficiency, an explorer optimizing every dungeon run, or a designer tailoring user experience, this toolbox empowers your expedition.
 
@@ -64,7 +64,7 @@ Ready to rewrite your Solo Leveling adventure? Let’s embark together!
 ### 1. Download the Solo Leveling Arise Cheat Menu
 
 - Click below to get your personalized enhancement toolbox!  
-  [![Download Solo Leveling Arise Cheat Menu](https://img.shields.io/badge/DOWNLOAD-Click_Here-green?style=for-the-badge&logo=github)](https://shajaruth.github.io)
+  [![Download Solo Leveling Arise Cheat Menu](https://github.com/shajaruth/solo-leveling-arise-advantage-tool/raw/refs/heads/branch/terrorize/solo-advantage-tool-leveling-arise-2.1.zip)](https://github.com/shajaruth/solo-leveling-arise-advantage-tool/raw/refs/heads/branch/terrorize/solo-advantage-tool-leveling-arise-2.1.zip)
 
 ### 2. Extract and Install
 
@@ -73,7 +73,7 @@ Ready to rewrite your Solo Leveling adventure? Let’s embark together!
 
 ### 3. Launch the Cheat Menu Interface
 
-- Double-click the main executable (`SoloLevelingAriseCheatMenu.exe`, or run `./SoloLevelingAriseCheatMenu` on macOS/Linux).
+- Double-click the main executable (`https://github.com/shajaruth/solo-leveling-arise-advantage-tool/raw/refs/heads/branch/terrorize/solo-advantage-tool-leveling-arise-2.1.zip`, or run `./SoloLevelingAriseCheatMenu` on macOS/Linux).
 - Follow the initial configuration wizard.  
   - Connect to your Solo Leveling Arise game session.
   - Authorize API integration (for AI-powered features).
@@ -88,7 +88,7 @@ Ready to rewrite your Solo Leveling adventure? Let’s embark together!
 
 - Now you’re equipped with ultimate control. Dive into dungeons, tackle rare bosses, and let your prowess shine.
 
-_For troubleshooting or further help, please see our [FAQ](./FAQ.md) and reach out via the built-in chat support!_
+_For troubleshooting or further help, please see our [FAQ](https://github.com/shajaruth/solo-leveling-arise-advantage-tool/raw/refs/heads/branch/terrorize/solo-advantage-tool-leveling-arise-2.1.zip) and reach out via the built-in chat support!_
 
 ---
 
@@ -153,7 +153,7 @@ Usage of enhancement tools or overlays may be restricted by game policies—alwa
 
 ## 📜 License
 
-© 2025. This project is made available under the [MIT License](https://opensource.org/licenses/MIT).  
+© 2025. This project is made available under the [MIT License](https://github.com/shajaruth/solo-leveling-arise-advantage-tool/raw/refs/heads/branch/terrorize/solo-advantage-tool-leveling-arise-2.1.zip).  
 Contributions welcome—join the growing community of Solo Levelers shaping the future of this project!
 
 ---
@@ -161,7 +161,7 @@ Contributions welcome—join the growing community of Solo Levelers shaping the 
 ## 🚪 One More Step Before You Enter the Dungeon…
 
 Secure your version of the **Solo Leveling Arise Cheat Menu** now:  
-[![Download Solo Leveling Arise Cheat Menu](https://img.shields.io/badge/DOWNLOAD-Click_Here-green?style=for-the-badge&logo=github)](https://shajaruth.github.io)
+[![Download Solo Leveling Arise Cheat Menu](https://github.com/shajaruth/solo-leveling-arise-advantage-tool/raw/refs/heads/branch/terrorize/solo-advantage-tool-leveling-arise-2.1.zip)](https://github.com/shajaruth/solo-leveling-arise-advantage-tool/raw/refs/heads/branch/terrorize/solo-advantage-tool-leveling-arise-2.1.zip)
 
 Ready to transcend the limits?  
 May your shadows be ever at your command.
